@@ -8,6 +8,7 @@ import Books from './pages/Books';
 import { books } from './data.js';
 import BookInfo from './pages/BooksInfo.jsx';
 import Cart from './pages/Cart.jsx';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -82,6 +83,7 @@ function App() {
         />
         </Routes>    
         <Footer />
+        <Analytics />
       </div>
     </Router>
   );
